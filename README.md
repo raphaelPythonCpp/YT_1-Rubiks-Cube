@@ -118,6 +118,34 @@ Mélangeur : un scramble de 360 mouvements sur un 20x20x20 prend ~1,8 s (`lResul
 
 ---
 
+## 📈 Graphiques de performance
+
+Le *Méga Test Solveur* écrit ses mesures dans `lResultatsSolver.txt`. Le script Python [`Assets/Codes/Python/graphique_solver_rubiks_cube.py`](Assets/Codes/Python/graphique_solver_rubiks_cube.py) les lit et trace une figure **interactive** (matplotlib, avec des sliders) pour tous les cubes de **1x1x1 à 50x50x50** (9 résolutions au minimum par dimension). Les images ci-dessous sont des captures de cette figure.
+
+Chaque figure contient :
+- **à gauche** : le temps passé dans chaque étape du solveur en fonction de la dimension (courbe noire = total) ;
+- **au milieu** : le nombre de mouvements puis le temps de résolution en fonction de la dimension, avec un **ajustement en loi de puissance** réglable (sliders *Facteur* et *Puissance*) ;
+- **à droite** : des **histogrammes** du nombre de mouvements et du temps de résolution (sliders *Precision* et *iDimension* pour choisir la dimension).
+
+Sur ces captures, l'ajustement affiché est `nbMouvements ≈ 27,11 · d²` et `temps ≈ 0,37 · d^5,30` (en µs), avec *d* la dimension.
+
+**Échelle linéaire / échelle log-log (dimensions 1 → 50)**
+
+![Méga test du solveur, échelle linéaire](Images/megasolver_1-50_linlin.png)
+![Méga test du solveur, échelle log-log](Images/megasolver_1-50_loglog.png)
+
+**Histogrammes pour quelques dimensions (échelle log-log)**
+
+| 2x2x2 | 3x3x3 |
+|:-:|:-:|
+| ![2x2x2](Images/megasolver_dim2_loglog.png) | ![3x3x3](Images/megasolver_dim3_loglog.png) |
+
+| 10x10x10 | 50x50x50 (échelle linéaire, 9 résolutions) |
+|:-:|:-:|
+| ![10x10x10](Images/megasolver_dim10_loglog.png) | ![50x50x50](Images/megasolver_dim50_linlin.png) |
+
+---
+
 ## 🎮 Commandes
 
 | Action | Touches |
@@ -148,6 +176,7 @@ Assets/
 │   └── Python/                scripts de graphiques et de génération de code
 ├── Backgrounds/, Boutons/, Logos/, Prefab/, Materials/, Settings/
 └── OutdoorsScene.unity     ← la scène à ouvrir
+Images/                     ← graphiques de performance du solveur (README)
 Packages/, ProjectSettings/ ← configuration Unity
 Table111.bin, Table222.bin  ← tables précalculées du solveur
 l*.txt                      ← résultats des tests (temps, précision)
