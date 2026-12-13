@@ -1,0 +1,16 @@
+Fin Test Solver : 5 cubes 1x1x1 résolus dans 100% dans tests en 77ms 753µs => 15ms 551µs / solve
+
+
+Fin Test Solver : 5 cubes 2x2x2 résolus dans 100% dans tests en 446ms 472µs => 89ms 294µs / solve
+
+
+Fin Test Solver : 5 cubes 3x3x3 résolus dans 100% dans tests en 84ms 933µs => 16ms 987µs / solve
+
+
+Fin Test Solver : 5 cubes 4x4x4 résolus dans 100% dans tests en 181ms 34µs => 36ms 207µs / solve
+
+
+Fin Test Solver : 5 cubes 5x5x5 résolus dans 100% dans tests en 264ms 961µs => 52ms 992µs / solve
+
+
+MegaTestSolver sur 5 dimensions (1 -> 5) et 5 solves / dimension (au minimum) en 1s 99ms

@@ -1,0 +1,5 @@
+profondeur 0 : 1 états visités | 0µs
+profondeur 1 : 10 états visités | 2ms 560µs
+profondeur 2 : 24 états visités | 8ms 585µs
+profondeur 3 : 24 états visités | 12ms 438µs
+

@@ -1,0 +1,86 @@
+---- Dimension 1 :
+- dtCreation : 8ms 618µs (55,42%)
+- dtMelange : 1ms 198µs (7,71%)
+- dtSolve : 2ms 386µs (15,35%)
+    - Chargement Table 1x1x1 : 295µs (12,36%)
+    - Orientation Cube Par Table : 122µs (5,1%)
+- dtMouvementsSolve : 12µs (0,08%)
+- dtDico : 364µs (2,34%)
+- dtValidation : 62µs (0,4%)
+
+
+
+---- Dimension 2 :
+- dtCreation : 5ms 284µs (5,92%)
+- dtMelange : 59µs (0,07%)
+- dtSolve : 83ms 884µs (93,94%)
+    - Chargement Table 2x2x2 : 82ms 757µs (98,66%)
+    - Solve Cube Par Table : 436µs (0,52%)
+    - Orientation Cube Par Table : 116µs (0,14%)
+- dtMouvementsSolve : 39µs (0,04%)
+- dtDico : 7µs (0,01%)
+- dtValidation : 2µs (0%)
+
+
+
+---- Dimension 3 :
+- dtCreation : 10ms 475µs (61,67%)
+- dtMelange : 104µs (0,61%)
+- dtSolve : 5ms 684µs (33,46%)
+    - F2L : 1ms 413µs (24,86%)
+    - Placement Coins Jaunes : 874µs (15,37%)
+    - Croix Blanche : 873µs (15,35%)
+    - Face Blanche : 791µs (13,91%)
+    - Croix Jaune : 564µs (9,92%)
+    - Placement Aretes Jaune : 269µs (4,74%)
+    - Orientation Coins Jaunes : 249µs (4,39%)
+    - Orientation Centre Blanc : 101µs (1,78%)
+    - Orientation Cube : 56µs (0,98%)
+    - Creation Mouvements : 20µs (0,35%)
+- dtMouvementsSolve : 684µs (4,03%)
+- dtDico : 11µs (0,06%)
+- dtValidation : 3µs (0,02%)
+
+
+
+---- Dimension 4 :
+- dtCreation : 17ms 292µs (47,76%)
+- dtMelange : 676µs (1,87%)
+- dtSolve : 12ms 660µs (34,97%)
+    - Centres : 4ms 431µs (35%)
+    - Aretes : 3ms 632µs (28,69%)
+    - F2L : 1ms 424µs (11,25%)
+    - Face Blanche : 740µs (5,85%)
+    - Placement Coins Jaunes : 657µs (5,19%)
+    - Croix Blanche : 517µs (4,08%)
+    - Orientation Coins Jaunes : 373µs (2,95%)
+    - Placement Aretes Jaune : 111µs (0,88%)
+    - Croix Jaune : 102µs (0,81%)
+    - Orientation Cube : 38µs (0,3%)
+    - Creation Mouvements : 37µs (0,29%)
+    - Orientation Centre Blanc : 30µs (0,24%)
+- dtMouvementsSolve : 5ms 489µs (15,16%)
+- dtDico : 42µs (0,11%)
+- dtValidation : 11µs (0,03%)
+
+
+
+---- Dimension 5 :
+- dtCreation : 24ms 562µs (46,35%)
+- dtMelange : 1ms 50µs (1,98%)
+- dtSolve : 17ms 683µs (33,37%)
+    - Centres : 7ms 305µs (41,31%)
+    - Aretes : 6ms 86µs (34,42%)
+    - F2L : 1ms 718µs (9,72%)
+    - Face Blanche : 828µs (4,68%)
+    - Croix Blanche : 730µs (4,13%)
+    - Orientation Coins Jaunes : 406µs (2,3%)
+    - Placement Coins Jaunes : 193µs (1,09%)
+    - Croix Jaune : 127µs (0,72%)
+    - Placement Aretes Jaune : 126µs (0,71%)
+    - Orientation Centre Blanc : 48µs (0,27%)
+    - Orientation Cube : 40µs (0,23%)
+    - Creation Mouvements : 25µs (0,14%)
+- dtMouvementsSolve : 9ms 640µs (18,19%)
+- dtDico : 16µs (0,03%)
+- dtValidation : 11µs (0,02%)

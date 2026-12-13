@@ -1,0 +1,28 @@
+[[1, 
+[2, 1, 1, 2, 2], 
+[11833, 33, 24, 20, 20], 
+[("Chargement Table 1x1x1", 294), ("Orientation Cube Par Table", 121), ("Total", 15550), ("Creation", 8617), ("Melange", 1198), ("Solve", 2386), ("Mouvements Solve", 11), ("Dico", 363), ("Validation", 61)]],
+
+
+[2, 
+[10, 11, 11, 9, 10], 
+[419155, 53, 88, 49, 73], 
+[("Chargement Table 2x2x2", 82757), ("Orientation Cube Par Table", 115), ("Solve Cube Par Table", 436), ("Total", 89294), ("Creation", 5283), ("Melange", 59), ("Solve", 83884), ("Mouvements Solve", 39), ("Dico", 7), ("Validation", 1)]],
+
+
+[3, 
+[164, 169, 143, 153, 158], 
+[22611, 1574, 1537, 1388, 1307], 
+[("Creation Mouvements", 20), ("Orientation Centre Blanc", 101), ("Croix Blanche", 872), ("Face Blanche", 790), ("F2L", 1413), ("Croix Jaune", 563), ("Placement Aretes Jaune", 269), ("Placement Coins Jaunes", 873), ("Orientation Coins Jaunes", 249), ("Orientation Cube", 55), ("Total", 16986), ("Creation", 10474), ("Melange", 103), ("Solve", 5683), ("Mouvements Solve", 683), ("Dico", 10), ("Validation", 3)]],
+
+
+[4, 
+[423, 459, 461, 404, 458], 
+[23241, 8392, 8708, 10654, 12304], 
+[("Creation Mouvements", 36), ("Centres", 4431), ("Orientation Centre Blanc", 29), ("Aretes", 3631), ("Croix Blanche", 516), ("Face Blanche", 740), ("F2L", 1424), ("Croix Jaune", 102), ("Placement Aretes Jaune", 110), ("Placement Coins Jaunes", 656), ("Orientation Coins Jaunes", 372), ("Orientation Cube", 37), ("Total", 36206), ("Creation", 17291), ("Melange", 675), ("Solve", 12660), ("Mouvements Solve", 5488), ("Dico", 41), ("Validation", 11)]],
+
+
+[5, 
+[649, 679, 669, 644, 719], 
+[18720, 19590, 16265, 15314, 18526], 
+[("Creation Mouvements", 24), ("Centres", 7304), ("Orientation Centre Blanc", 48), ("Aretes", 6086), ("Croix Blanche", 730), ("Face Blanche", 828), ("F2L", 1718), ("Croix Jaune", 127), ("Placement Aretes Jaune", 125), ("Placement Coins Jaunes", 193), ("Orientation Coins Jaunes", 406), ("Orientation Cube", 40), ("Total", 52992), ("Creation", 24562), ("Melange", 1049), ("Solve", 17683), ("Mouvements Solve", 9640), ("Dico", 16), ("Validation", 10)]]]
